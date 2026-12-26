@@ -626,7 +626,7 @@ fun HorizonSettingsDialog(
                         fontSize = 12.sp
                     )
                     Text(
-                        text = "Minecraft Cubiq Edition uses your active Cubiq Launcher account session for authentication and skin loading.",
+                        text = "Minecraft Cubiq Edition uses your active Lenix Launcher account session for authentication and skin loading.",
                         color = Color(0xFF94A3B8),
                         fontFamily = MinecraftFontFamily,
                         fontSize = 11.sp

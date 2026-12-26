@@ -773,7 +773,7 @@ object AllSettings : SettingsRegistry() {
 
         "launcherColorTheme",
 
-        ColorThemeType.VERDANTFIELD
+        ColorThemeType.VERDANT_DAWN
 
     )
 
@@ -1297,7 +1297,7 @@ object AllSettings : SettingsRegistry() {
 
 
     /**
-     * Cubiq Launcher custom font style ("manrope", "minecraft", "plus_jakarta", "outfit", "space_grotesk", "jetbrains_mono", "sans", "serif", "system", "custom")
+     * Lenix Launcher custom font style ("manrope", "minecraft", "plus_jakarta", "outfit", "space_grotesk", "jetbrains_mono", "sans", "serif", "system", "custom")
      */
     val launcherFont = stringSetting("launcherFont", "manrope")
 

@@ -140,7 +140,7 @@ class PathManager {
             legacyNames.forEach { legacyName ->
                 val legacyDir = File(DIR_FILES_EXTERNAL, legacyName)
                 if (legacyDir.exists()) {
-                    val targetDir = File(DIR_FILES_EXTERNAL, "Cubiq Launcher")
+                    val targetDir = File(DIR_FILES_EXTERNAL, "Lenix Launcher")
                     if (!targetDir.exists()) {
                         legacyDir.renameTo(targetDir)
                     } else if (legacyDir.isDirectory) {

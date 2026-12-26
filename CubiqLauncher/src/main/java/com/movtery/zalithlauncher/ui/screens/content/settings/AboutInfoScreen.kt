@@ -245,7 +245,7 @@ fun AboutInfoScreen(
 
                         Text(
 
-                            text = "Notice: Cubiq Launcher is an unofficial version (fork) of Zalith Launcher 2, modified under the GNU General Public License v3.",
+                            text = "Notice: Lenix Launcher is an unofficial version (fork) of Zalith Launcher 2, modified under the GNU General Public License v3. Based on Cubiq Launcher by VivxKumar07.",
 
                             style = MaterialTheme.typography.bodySmall,
 

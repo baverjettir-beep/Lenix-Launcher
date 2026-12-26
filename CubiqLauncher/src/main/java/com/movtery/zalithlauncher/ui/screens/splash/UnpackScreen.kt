@@ -177,7 +177,7 @@ fun UnpackScreen(
                         Text(
                             modifier = Modifier.padding(10.dp),
                             text = if (installing) {
-                                "Preparing Cubiq Launcher components, LWJGL libraries, and native files..."
+                                "Preparing Lenix Launcher components, LWJGL libraries, and native files..."
                             } else {
                                 "Cubiq prepares essential LWJGL libraries and launcher components for Minecraft: Java Edition. Java runtimes download automatically when needed."
                             },

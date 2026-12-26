@@ -360,7 +360,7 @@ fun MinecraftRealmsScreen(
                             )
                             Spacer(modifier = Modifier.height(3.dp))
                             Text(
-                                text = "Send friend requests directly through Cubiq Launcher and invite your friends to join your Minecraft world!",
+                                text = "Send friend requests directly through Lenix Launcher and invite your friends to join your Minecraft world!",
                                 color = Color(0xFFCCCCCC),
                                 fontFamily = MinecraftFontFamily,
                                 fontSize = 10.sp
@@ -526,7 +526,7 @@ fun MinecraftRealmsScreen(
                                         MinecraftButton(
                                             onClick = {
                                                 val cm = context.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
-                                                val clip = ClipData.newPlainText("Minecraft World Invite", "Join my Minecraft world on Cubiq Launcher! IP: localhost:25565")
+                                                val clip = ClipData.newPlainText("Minecraft World Invite", "Join my Minecraft world on Lenix Launcher! IP: localhost:25565")
                                                 cm.setPrimaryClip(clip)
                                                 Toast.makeText(context, "World invite copied! Send to ${friend.username}", Toast.LENGTH_SHORT).show()
                                             },

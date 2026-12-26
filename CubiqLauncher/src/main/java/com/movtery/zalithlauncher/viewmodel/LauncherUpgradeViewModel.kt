@@ -124,7 +124,7 @@ class LauncherUpgradeViewModel: ViewModel() {
         onIsLatest: suspend () -> Unit = {}
     ) {
         viewModelScope.launch {
-            Logger.info(TAG, "App start check: Cubiq Launcher is up-to-date.")
+            Logger.info(TAG, "App start check: Lenix Launcher is up-to-date.")
             updateLastCheckTime()
         }
     }

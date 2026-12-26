@@ -2591,7 +2591,7 @@ fun ForkWarningDialog(
 
 
 
-                        text = "Cubiq Launcher is an independent, unofficial fork of Zalith Launcher 2, licensed under the GNU General Public License v3.0 (GPLv3).",
+                        text = "Lenix Launcher is an independent, unofficial fork of Zalith Launcher 2, licensed under the GNU General Public License v3. Based on Cubiq Launcher by VivxKumar07.0 (GPLv3). Based on Cubiq Launcher by VivxKumar07.",
 
 
 
@@ -2691,7 +2691,7 @@ fun ForkWarningDialog(
 
 
 
-                        text = "All modifications and source code comply with GPLv3. For support or bug reports, please use the official Cubiq Launcher community.",
+                        text = "All modifications and source code comply with GPLv3. For support or bug reports, please use the official Lenix Launcher community.",
 
 
 

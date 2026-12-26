@@ -325,7 +325,7 @@ fun CubiqOpeningIntroOverlay(
                 ) {
                     Image(
                         painter = painterResource(R.drawable.img_cubiq_emblem),
-                        contentDescription = "Cubiq Launcher",
+                        contentDescription = "Lenix Launcher",
                         modifier = Modifier.size(logoImgSize),
                     )
                 }

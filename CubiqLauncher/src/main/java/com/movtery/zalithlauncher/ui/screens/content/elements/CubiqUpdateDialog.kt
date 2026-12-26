@@ -313,7 +313,7 @@ fun CubiqUpdateDialog(
                     ) {
                         Image(
                             painter = painterResource(R.mipmap.ic_launcher),
-                            contentDescription = "Cubiq Launcher",
+                            contentDescription = "Lenix Launcher",
                             modifier = Modifier
                                 .size(36.dp)
                                 .clip(RoundedCornerShape(6.dp))
@@ -682,7 +682,7 @@ private fun installApk(context: Context, apkFile: File) {
                 context.startActivity(intent)
                 Toast.makeText(
                     context,
-                    "Please allow installation from Cubiq Launcher, then return to install",
+                    "Please allow installation from Lenix Launcher, then return to install",
                     Toast.LENGTH_LONG
                 ).show()
                 return
